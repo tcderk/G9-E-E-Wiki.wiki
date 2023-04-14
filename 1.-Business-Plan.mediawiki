@@ -3,10 +3,10 @@
 *B] Long-Term Vision Statement
 
 *C. External Opportunities
-     Here at [Company Name] we have goals to work alongside NYU's neuroscience research department in order to 
- improve the use of our technology and to help advance the knowledge of neuroscience as a whole. With the use of
- electroencephalograms (EEG) we hope to make the use of nunchuk controllers unnecessary, making the mind the 
- controller. With this leap we can create a device that will be a useful entertainment tool for those with physical
+     Here at [Company Name] we have goals to work alongside NYU's neuroscience research department in order to improve
+ the use of our technology and to help advance the knowledge of neuroscience as a whole. With the use of 
+ electroencephalograms (EEG) we hope to make the use of nunchuk controllers unnecessary, making the mind the controller.
+ With this leap we can create a device that will be a useful entertainment tool for those with physical
  limitations preventing them from being able to use conventional VR equipment. 
      Secondly we also plan to research artificial limbs from wings to tails to extra arms which are feasible in a virtual
  world but not so much the physical world. This will improve the rehabilitation required for prosthetics. We also will be able to
