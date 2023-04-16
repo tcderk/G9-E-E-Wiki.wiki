@@ -18,6 +18,14 @@ C. External Opportunities
 
 *D] Teams
 
-*E] Strategy
+E] Strategy
+One of the leading alternative VR control schemes is the VR treadmill. VR treadmills allow for movement control by simulating walking, crouching, and running. One company in that area is KAT VR, with their KAT Walk line of 360-degree treadmills. 
+
+Their leading product, the KAT Walk C2, retails at a starting price of $1,299. It was promoted through a successful Kickstarter campaign in summer 2022. The previous version, the KAT Walk C, was also successfully promoted on Kickstarter in summer 2020.
+
+KAT VR’s target audience is VR gaming. As a form of VR motion control, their main selling points were useability, and intuitive and natural control. KAT claims that their VR treadmill offers full-body movement without space restrictions. Upon release, reviewers praised the overall small footprint. It allows for “free locomotion”, which would otherwise require a large, empty space, Another main selling point is 360-degrees of infinite and natural movement. Reviewers describe the treadmill as successful in its mission, but not totally natural in movement. Since the KAT Walk doesn’t have a moving surface, the sensation is more of foot-shuffling rather than walking.
+
+A few key points can be taken from KAT VR’s campaign: KAT VR did not invent the VR treadmill, and the target audience of VR gaming is also a good candidate for crowdfunding. KAT VR’s strength was their success in refining the VR treadmill package. By comparison, we would be pioneering our EEG controller. KAT VR also targeted gamers, who are more likely to be interested and invest in novel gaming peripherals. 
+
 
 *F] Slogan
