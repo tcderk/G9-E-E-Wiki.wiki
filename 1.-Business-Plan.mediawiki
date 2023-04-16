@@ -27,5 +27,29 @@ KAT VR’s target audience is VR gaming. As a form of VR motion control, their m
 
 A few key points can be taken from KAT VR’s campaign: KAT VR did not invent the VR treadmill, and the target audience of VR gaming is also a good candidate for crowdfunding. KAT VR’s strength was their success in refining the VR treadmill package. By comparison, we would be pioneering our EEG controller. KAT VR also targeted gamers, who are more likely to be interested and invest in novel gaming peripherals. 
 
+OKR 1:
+
+Objective: 
+To introduce the EEG product at a somewhat reasonable price.
+
+Key Result:
+The final price of the equipment will be no greater than $1000 for the EEG controller input device. This figure is set with the context of the current date, Q1 2023. As technology advances over 3 - 5 years, the price of VR is likely to decrease. $1000 is a reasonable goal due to the uniqueness and complexity of such technology.
+
+OKR 2:
+
+Objective:
+To be recognized by the VR market as a viable VR control scheme.
+
+Key Result:
+Launch alongside a game or VR experience that is designed to use the EEG controller as the primary intended input.
+
+OKR 3:
+
+Objective:
+To be recognized by accessibility and disability awareness organizations as a legitimate product.
+
+Key Result:
+Seek recognition by groups such as SpecialEffect, Warfighter Engaged, and The AbleGamers Foundation.
+
 
 *F] Slogan
