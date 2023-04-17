@@ -19,8 +19,9 @@ C. External Opportunities
 *D] Teams
 
 E] Strategy
- One of the leading alternative VR control schemes is the VR treadmill. VR treadmills allow for movement control by simulating walking, crouching, and 
- running. One company in that area is KAT VR, with their KAT Walk line of 360-degree treadmills. 
+ One of the leading alternative VR control schemes is the VR treadmill. VR treadmills allow for movement 
+ control by simulating walking, crouching, and running. One company in that area is KAT VR, with their KAT Walk
+ line of 360-degree treadmills. 
 
  Their leading product, the KAT Walk C2, retails at a starting price of $1,299. It was promoted through a successful Kickstarter campaign in summer 2022. 
  The previous version, the KAT Walk C, was also successfully promoted on Kickstarter in summer 2020.
