@@ -1,6 +1,6 @@
-*A] Company Name
+A] Company Name
 
-*B] Long-Term Vision Statement
+B] Long-Term Vision Statement
 
 C. External Opportunities
      Here at Limbrum we have goals to work alongside NYU's neuroscience research department in order to
@@ -16,7 +16,7 @@ C. External Opportunities
  scientists and gamers possibilities that this VR technology is capable of.
 
 
-*D] Teams
+D] Teams
 
 E] Strategy
      One of the leading alternative VR control schemes is the VR treadmill. VR treadmills allow for movement 
@@ -64,4 +64,4 @@ E] Strategy
  Seek recognition by groups such as SpecialEffect, Warfighter Engaged, and The AbleGamers Foundation.
 
 
-*F] Slogan
+F] Slogan
