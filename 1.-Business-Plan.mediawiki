@@ -40,12 +40,12 @@ E] Strategy
 *OKR 1:
 
  Objective: 
- To introduce the EEG product at a somewhat reasonable price.
+     To introduce the EEG product at a somewhat reasonable price.
 
  Key Result:
- The final price of the equipment will be no greater than $1000 for the EEG controller input device. This figure is set with the context of the current 
- date, Q1 2023. As technology advances over 3 - 5 years, the price of VR is likely to decrease. $1000 is a reasonable goal due to the uniqueness and 
- complexity of such technology.
+     The final price of the equipment will be no greater than $1000 for the EEG controller input device. This figure
+ is set with the context of the current date, Q1 2023. As technology advances over 3 - 5 years, the price of VR is
+ likely to decrease. $1000 is a reasonable goal due to the uniqueness and complexity of such technology.
 
 *OKR 2:
 
