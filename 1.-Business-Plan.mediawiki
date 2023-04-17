@@ -19,37 +19,47 @@ C. External Opportunities
 *D] Teams
 
 E] Strategy
-One of the leading alternative VR control schemes is the VR treadmill. VR treadmills allow for movement control by simulating walking, crouching, and running. One company in that area is KAT VR, with their KAT Walk line of 360-degree treadmills. 
+ One of the leading alternative VR control schemes is the VR treadmill. VR treadmills allow for movement control by simulating walking, crouching, and 
+ running. One company in that area is KAT VR, with their KAT Walk line of 360-degree treadmills. 
 
-Their leading product, the KAT Walk C2, retails at a starting price of $1,299. It was promoted through a successful Kickstarter campaign in summer 2022. The previous version, the KAT Walk C, was also successfully promoted on Kickstarter in summer 2020.
+ Their leading product, the KAT Walk C2, retails at a starting price of $1,299. It was promoted through a successful Kickstarter campaign in summer 2022. 
+ The previous version, the KAT Walk C, was also successfully promoted on Kickstarter in summer 2020.
 
-KAT VR’s target audience is VR gaming. As a form of VR motion control, their main selling points were useability, and intuitive and natural control. KAT claims that their VR treadmill offers full-body movement without space restrictions. Upon release, reviewers praised the overall small footprint. It allows for “free locomotion”, which would otherwise require a large, empty space, Another main selling point is 360-degrees of infinite and natural movement. Reviewers describe the treadmill as successful in its mission, but not totally natural in movement. Since the KAT Walk doesn’t have a moving surface, the sensation is more of foot-shuffling rather than walking.
+ KAT VR’s target audience is VR gaming. As a form of VR motion control, their main selling points were useability, and intuitive and natural control. KAT 
+ claims that their VR treadmill offers full-body movement without space restrictions. Upon release, reviewers praised the overall small footprint. It 
+ allows for “free locomotion”, which would otherwise require a large, empty space, Another main selling point is 360-degrees of infinite and natural 
+ movement. Reviewers describe the treadmill as successful in its mission, but not totally natural in movement. Since the KAT Walk doesn’t have a moving 
+ surface, the sensation is more of foot-shuffling rather than walking.
 
-A few key points can be taken from KAT VR’s campaign: KAT VR did not invent the VR treadmill, and the target audience of VR gaming is also a good candidate for crowdfunding. KAT VR’s strength was their success in refining the VR treadmill package. By comparison, we would be pioneering our EEG controller. KAT VR also targeted gamers, who are more likely to be interested and invest in novel gaming peripherals. 
+ A few key points can be taken from KAT VR’s campaign: KAT VR did not invent the VR treadmill, and the target audience of VR gaming is also a good 
+ candidate for crowdfunding. KAT VR’s strength was their success in refining the VR treadmill package. By comparison, we would be pioneering our EEG 
+ controller. KAT VR also targeted gamers, who are more likely to be interested and invest in novel gaming peripherals. 
 
-OKR 1:
+*OKR 1:
 
-Objective: 
-To introduce the EEG product at a somewhat reasonable price.
+ Objective: 
+ To introduce the EEG product at a somewhat reasonable price.
 
-Key Result:
-The final price of the equipment will be no greater than $1000 for the EEG controller input device. This figure is set with the context of the current date, Q1 2023. As technology advances over 3 - 5 years, the price of VR is likely to decrease. $1000 is a reasonable goal due to the uniqueness and complexity of such technology.
+ Key Result:
+ The final price of the equipment will be no greater than $1000 for the EEG controller input device. This figure is set with the context of the current 
+ date, Q1 2023. As technology advances over 3 - 5 years, the price of VR is likely to decrease. $1000 is a reasonable goal due to the uniqueness and 
+ complexity of such technology.
 
-OKR 2:
+*OKR 2:
 
-Objective:
-To be recognized by the VR market as a viable VR control scheme.
+ Objective:
+ To be recognized by the VR market as a viable VR control scheme.
 
-Key Result:
-Launch alongside a game or VR experience that is designed to use the EEG controller as the primary intended input.
+ Key Result:
+ Launch alongside a game or VR experience that is designed to use the EEG controller as the primary intended input.
 
-OKR 3:
+*OKR 3:
 
-Objective:
-To be recognized by accessibility and disability awareness organizations as a legitimate product.
+ Objective:
+ To be recognized by accessibility and disability awareness organizations as a legitimate product.
 
-Key Result:
-Seek recognition by groups such as SpecialEffect, Warfighter Engaged, and The AbleGamers Foundation.
+*Key Result:
+ Seek recognition by groups such as SpecialEffect, Warfighter Engaged, and The AbleGamers Foundation.
 
 
 *F] Slogan
