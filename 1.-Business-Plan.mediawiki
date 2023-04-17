@@ -50,18 +50,19 @@ E] Strategy
 *OKR 2:
 
  Objective:
- To be recognized by the VR market as a viable VR control scheme.
+     To be recognized by the VR market as a viable VR control scheme.
 
  Key Result:
- Launch alongside a game or VR experience that is designed to use the EEG controller as the primary intended input.
+     Launch alongside a game or VR experience that is designed to use the EEG controller as the primary intended
+ input.
 
 *OKR 3:
 
  Objective:
- To be recognized by accessibility and disability awareness organizations as a legitimate product.
+     To be recognized by accessibility and disability awareness organizations as a legitimate product.
 
 *Key Result:
- Seek recognition by groups such as SpecialEffect, Warfighter Engaged, and The AbleGamers Foundation.
+     Seek recognition by groups such as SpecialEffect, Warfighter Engaged, and The AbleGamers Foundation.
 
 
 F] Slogan
