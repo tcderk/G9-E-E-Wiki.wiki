@@ -46,7 +46,7 @@ E] Strategy
  date, Q1 2023. As technology advances over 3 - 5 years, the price of VR is likely to decrease. $1000 is a reasonable goal due to the uniqueness and 
  complexity of such technology.
 
-**OKR 2:
+*OKR 2:
 
  Objective:
  To be recognized by the VR market as a viable VR control scheme.
@@ -54,12 +54,12 @@ E] Strategy
  Key Result:
  Launch alongside a game or VR experience that is designed to use the EEG controller as the primary intended input.
 
-**OKR 3:
+*OKR 3:
 
  Objective:
  To be recognized by accessibility and disability awareness organizations as a legitimate product.
 
-**Key Result:
+*Key Result:
  Seek recognition by groups such as SpecialEffect, Warfighter Engaged, and The AbleGamers Foundation.
 
 
