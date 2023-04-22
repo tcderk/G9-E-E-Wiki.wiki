@@ -4,7 +4,6 @@ Limbrum
 = B] Long-Term Vision Statement
 
 = C. External Opportunities
-
 Here at Limbrum we have goals to work alongside NYU's neuroscience research department in order to improve the use of our technology and to help
 advance the knowledge of neuroscience as a whole. With the use of electroencephalograms (EEG) we hope to make the use of nunchuk controllers
 unnecessary, making the mind the controller. With this leap we can create a device that will be a useful entertainment tool for those with physical 
@@ -17,65 +16,65 @@ customization allowing them to have the ability to add tails, wings, or extra ar
 We will be bringing our work to neuroscience conventions around the globe as well as E3 to show both scientists and gamers possibilities that
 this VR technology is capable of.
 
-
 = D] Teams
 === Research and Development
- David Kromka
+David Kromka
 https://user-images.githubusercontent.com/46538919/233803734-36b213e3-bd58-41f9-8937-9aa990a4f121.jpg
 
- David Kromka is head of Research and Development and is helping with the brilliant minds at NYU’s neurology
- dept. in the research for the companies VR devices and dedicated into researching the effectiveness of EEG
- systems as controller interfaces for VR. He grew up fascinated and curious about the inside and outside of
- electronic devices and how they work. He started his passion with repairing and restoring retro consoles to
- later improve these devices with mods, altering the devices hardware and software. His passion with tinkering
- and software skills makes him fit for researching these devices. He hopes to make a complete system that can
- generate a full-dive-like experience in VR benefiting those who have more physical restraints allowing them to
- enjoy games much more freely.
+David Kromka is head of Research and Development and is helping with the brilliant minds at NYU’s neurology
+dept. in the research for the companies VR devices and dedicated into researching the effectiveness of EEG
+systems as controller interfaces for VR. He grew up fascinated and curious about the inside and outside of
+electronic devices and how they work. He started his passion with repairing and restoring retro consoles to
+later improve these devices with mods, altering the devices hardware and software. His passion with tinkering
+and software skills makes him fit for researching these devices. He hopes to make a complete system that can
+generate a full-dive-like experience in VR benefiting those who have more physical restraints allowing them to
+enjoy games much more freely.
 
 = E] Strategy
-     One of the leading alternative VR control schemes is the VR treadmill. VR treadmills allow for movement 
- control by simulating walking, crouching, and running. One company in that area is KAT VR, with their KAT Walk
- line of 360-degree treadmills. 
-     Their leading product, the KAT Walk C2, retails at a starting price of $1,299. It was promoted through a
- successful Kickstarter campaign in summer 2022. The previous version, the KAT Walk C, was also successfully
- promoted on Kickstarter in summer 2020.
-     KAT VR’s target audience is VR gaming. As a form of VR motion control, their main selling points were
- useability, and intuitive and natural control. KAT claims that their VR treadmill offers full-body movement
- without space restrictions. Upon release, reviewers praised the overall small footprint. It allows for “free
- locomotion”, which would otherwise require a large, empty space, Another main selling point is 360-degrees of
- infinite and natural movement. Reviewers describe the treadmill as successful in its mission, but not totally
- natural in movement. Since the KAT Walk doesn’t have a moving surface, the sensation is more of foot-shuffling
- rather than walking.
-     A few key points can be taken from KAT VR’s campaign: KAT VR did not invent the VR treadmill, and the target
- audience of VR gaming is also a good candidate for crowdfunding. KAT VR’s strength was their success in refining
- the VR treadmill package. By comparison, we would be pioneering our EEG controller. KAT VR also targeted gamers,
- who are more likely to be interested and invest in novel gaming peripherals. 
+One of the leading alternative VR control schemes is the VR treadmill. VR treadmills allow for movement 
+control by simulating walking, crouching, and running. One company in that area is KAT VR, with their KAT Walk
+line of 360-degree treadmills. 
+
+Their leading product, the KAT Walk C2, retails at a starting price of $1,299. It was promoted through a
+successful Kickstarter campaign in summer 2022. The previous version, the KAT Walk C, was also successfully
+promoted on Kickstarter in summer 2020.
+
+KAT VR’s target audience is VR gaming. As a form of VR motion control, their main selling points were
+useability, and intuitive and natural control. KAT claims that their VR treadmill offers full-body movement
+without space restrictions. Upon release, reviewers praised the overall small footprint. It allows for “free
+locomotion”, which would otherwise require a large, empty space, Another main selling point is 360-degrees of
+infinite and natural movement. Reviewers describe the treadmill as successful in its mission, but not totally
+natural in movement. Since the KAT Walk doesn’t have a moving surface, the sensation is more of foot-shuffling
+rather than walking.
+
+A few key points can be taken from KAT VR’s campaign: KAT VR did not invent the VR treadmill, and the target
+audience of VR gaming is also a good candidate for crowdfunding. KAT VR’s strength was their success in refining
+the VR treadmill package. By comparison, we would be pioneering our EEG controller. KAT VR also targeted gamers,
+who are more likely to be interested and invest in novel gaming peripherals.
+ 
 === OKR 1:
+Objective: 
+To introduce the EEG product at a somewhat reasonable price.
 
- Objective: 
-     To introduce the EEG product at a somewhat reasonable price.
-
- Key Result:
-     The final price of the equipment will be no greater than $1000 for the EEG controller input device. This
- figure is set with the context of the current date, Q1 2023. As technology advances over 3 - 5 years, the price
- of VR is likely to decrease. $1000 is a reasonable goal due to the uniqueness and complexity of such technology.
+Key Result:
+The final price of the equipment will be no greater than $1000 for the EEG controller input device. This
+figure is set with the context of the current date, Q1 2023. As technology advances over 3 - 5 years, the price
+of VR is likely to decrease. $1000 is a reasonable goal due to the uniqueness and complexity of such technology.
 
 === OKR 2:
+Objective:
+To be recognized by the VR market as a viable VR control scheme.
 
- Objective:
-     To be recognized by the VR market as a viable VR control scheme.
-
- Key Result:
-     Launch alongside a game or VR experience that is designed to use the EEG controller as the primary intended
- input.
+Key Result:
+Launch alongside a game or VR experience that is designed to use the EEG controller as the primary intended
+input.
 
 === OKR 3:
-
- Objective:
-     To be recognized by accessibility and disability awareness organizations as a legitimate product.
+Objective:
+To be recognized by accessibility and disability awareness organizations as a legitimate product.
 
 === Key Result:
-     Seek recognition by groups such as SpecialEffect, Warfighter Engaged, and The AbleGamers Foundation.
+Seek recognition by groups such as SpecialEffect, Warfighter Engaged, and The AbleGamers Foundation.
 
 
 = F] Slogan
