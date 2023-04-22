@@ -18,6 +18,15 @@ C. External Opportunities
 
 
 D] Teams
+*Research and Development
+ David Kromka is head of Research and Development and is helping with the brilliant minds at NYU’s neurology
+ dept. in the research for the companies VR devices and dedicated into researching the effectiveness of EEG
+ systems as controller interfaces for VR. He grew up fascinated and curious about the inside and outside of
+ electronic devices and how they work. He started his passion with repairing and restoring retro consoles to
+ later improve these devices with mods, altering the devices hardware and software. His passion with tinkering
+ and software skills makes him fit for researching these devices. He hopes to make a complete system that can
+ generate a full-dive-like experience in VR benefiting those who have more physical restraints allowing them to
+ enjoy games much more freely.
 
 E] Strategy
      One of the leading alternative VR control schemes is the VR treadmill. VR treadmills allow for movement 
